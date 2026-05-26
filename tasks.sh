@@ -1,5 +1,6 @@
 #!/bin/bash
-tasks_file="/home/kali/sentinel_project/.admin_tasks"
+SCRIPT_DIR="$(dirname "$(realpath "$0")")"
+tasks_file="$SCRIPT_DIR/sentinel_users"
 if [ ! -f "$tasks_file" ] ; then
 	touch "$tasks_file"
 fi

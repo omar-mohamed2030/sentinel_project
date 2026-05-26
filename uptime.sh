@@ -1,5 +1,6 @@
 #!/bin/bash
-file="/home/kali/sentinel_project/.watchlist.conf"
+SCRIPT_DIR="$(dirname "$(realpath "$0")")"
+file="$SCRIPT_DIR/sentinel_users"
 if [ ! -f "$file" ] ; then
 	touch "$file"
 fi

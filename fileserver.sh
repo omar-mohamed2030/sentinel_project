@@ -1,5 +1,6 @@
 #!/bin/bash
-pid_file="/home/kali/sentinel_project/server.pid"
+SCRIPT_DIR="$(dirname "$(realpath "$0")")"
+pid_file="$SCRIPT_DIR/sentinel_users"
 echo "====== FILE SERVER ======"
 echo "1) start server"
 echo "2) stop server"

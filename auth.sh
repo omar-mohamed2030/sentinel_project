@@ -1,7 +1,8 @@
 #!/bin/bash
+SCRIPT_DIR="$(dirname "$(realpath "$0")")"
 clear
 echo "==============sentinel==============="
-users_files="/home/kali/sentinel_project/sentinel_users"
+users_files="$SCRIPT_DIR/sentinel_users"
 if [ ! -f "$users_files" ] ; then
 	touch "$users_files"
 	chmod 600 "$users_files"
